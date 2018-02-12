@@ -1,0 +1,20 @@
+It is possible to migrate user data (bookmarks etc) from Chrome/Chromium/older Bromite to a more recent Bromite.
+
+**DISCLAIMER:** no guarantees, this is not an officially supported operation although some users report it working
+
+**Root is required to perform this operation.**
+
+To copy history, bookmarks etc from Chrome you need to copy some files (do this before uninstalling the original browser) into the new installation paths.
+
+These instructions can be followed: 
+https://android.stackexchange.com/questions/85176/how-to-export-bookmarks-from-chrome-in-android
+
+Go to the directory _/data/data/com.bromite.bromite/app_chrome/Default/_ and copy the files `bookmarks`, `bookmarks.bak`, `History`, `Visited Links`, `Favicons`, `Cookies`, `Top Sites` to some other backup location.
+
+To copy the open tabs these instructions can be followed: https://android.stackexchange.com/questions/56635/how-can-i-export-the-list-of-open-chrome-tabs
+
+You need to copy the folder `app_tabs` from `/data/data/com.bromite.bromite/` to a backup location.
+
+After having uninstalled the old version of Bromite (you can keep Chrome or Chromium installed) then proceed to install the new version and run the new browser once for the folder structure to be generated; afterwards you can paste the old files (that you copied in the backup location) in the correct folders.
+
+
