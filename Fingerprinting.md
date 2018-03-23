@@ -1,0 +1,10 @@
+Bromite does not address fingerprinting in any particular way (e.g. spoofing), but rather aims at reducing leaked information.
+
+Current features of Bromite which have impact (negative/positive) on browser fingerprinting:
+* no battery API information is returned
+* User-Agent does not contain phone model and build identifier
+
+# Further reads
+
+* https://wiki.mozilla.org/Fingerprinting
+* https://www.chromium.org/Home/chromium-security/client-identification-mechanisms
