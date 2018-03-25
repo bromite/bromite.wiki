@@ -12,6 +12,7 @@ Current features of Bromite which have impact (negative/positive) on browser fin
 
 # Leakage/tracking tests
 
-* https://browserleaks.com/
+* https://www.bromite.org/detect - Bromite fingerprinting mitigations test page
+* https://browserleaks.com/ (most complete/friendly)
 * https://panopticlick.eff.org/
 * https://audiofingerprint.openwpm.com/
