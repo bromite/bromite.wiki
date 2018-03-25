@@ -3,6 +3,7 @@ Bromite does not address fingerprinting in any particular way (e.g. spoofing), b
 Current features of Bromite which have impact (negative/positive) on browser fingerprinting:
 * no battery API information is returned
 * User-Agent does not contain phone model and build identifier
+* some Canvas and AudioContext functions are disabled
 
 # Further reads
 
