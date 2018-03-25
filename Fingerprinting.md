@@ -14,3 +14,4 @@ Current features of Bromite which have impact (negative/positive) on browser fin
 
 * https://browserleaks.com/
 * https://panopticlick.eff.org/
+* https://audiofingerprint.openwpm.com/
