@@ -8,9 +8,9 @@ Current features of Bromite which have impact (negative/positive) on browser fin
 
 * https://wiki.mozilla.org/Fingerprinting
 * https://www.chromium.org/Home/chromium-security/client-identification-mechanisms
+* More links here: https://amiunique.org/links
 
 # Leakage/tracking tests
 
 * https://browserleaks.com/
 * https://panopticlick.eff.org/
-* https://amiunique.org/
