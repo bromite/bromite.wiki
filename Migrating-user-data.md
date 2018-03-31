@@ -2,7 +2,7 @@ It is possible to migrate user data (bookmarks etc) from Chrome/Chromium/older B
 
 **DISCLAIMER:** no guarantees, this is not an officially supported operation although some users report it working
 
-**Root is required to perform this operation.**
+# With root
 
 To copy history, bookmarks etc from Chrome you need to copy some files (do this before uninstalling the original browser) into the new installation paths.
 
@@ -17,4 +17,6 @@ You need to copy the folder `app_tabs` from `/data/data/com.bromite.bromite/` to
 
 After having uninstalled the old version of Bromite (you can keep Chrome or Chromium installed) then proceed to install the new version and run the new browser once for the folder structure to be generated; afterwards you can paste the old files (that you copied in the backup location) in the correct folders.
 
+# Without root
 
+You can reproduce the same step by using the Android backup functionality as explained in: https://blog.shvetsov.com/2013/02/access-android-app-data-without-root.html
