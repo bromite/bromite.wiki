@@ -19,4 +19,4 @@ After having uninstalled the old version of Bromite (you can keep Chrome or Chro
 
 # Without root
 
-You can reproduce the same step by using the Android backup functionality as explained in: https://blog.shvetsov.com/2013/02/access-android-app-data-without-root.html
+You can reproduce the same steps by using the Android backup functionality as explained in: https://blog.shvetsov.com/2013/02/access-android-app-data-without-root.html
