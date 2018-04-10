@@ -4,7 +4,7 @@ The idea of installing Bromite's WebView is to have all apps (and Android itself
 
 # With root
 
-If you have root then you can disable Chrome's System Webview and then install the one provided by Bromite (it can be found in [Releases](https://github.com/bromite/bromite/releases)).
+If you have root then you can disable Chrome's System Webview and then install the one provided by Bromite (latest version can be found [here](https://www.bromite.org/system_web_view), other versions are in [Releases](https://github.com/bromite/bromite/releases)).
 
 # Without root
 
