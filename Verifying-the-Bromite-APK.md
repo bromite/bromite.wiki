@@ -34,3 +34,4 @@ This is the current Bromite certificate fingerprint:
 ```
 E1:EE:5C:D0:76:D7:B0:DC:84:CB:2B:45:FB:78:B8:6D:F2:EB:39:A3:B6:C5:6B:A3:DC:29:2A:5E:0C:3B:95:04
 ```
+This fingerprint will not change unless needed by new APK (Android) standards.
