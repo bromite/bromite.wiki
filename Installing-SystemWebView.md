@@ -1,17 +1,21 @@
 The idea of installing Bromite's WebView is to have all apps (and Android itself) use Bromite's features as well.
 
-**BEWARE:** this is not an officially supported procedure, it may or may not work. Be prepared to restore original SystemWebView if something goes wrong. Part of this page is based on https://www.chromium.org/developers/androidwebview/android-webview-beta
+**BEWARE:** this is not an officially supported procedure, it may or may not work. Be prepared to restore original SystemWebView if something goes wrong.
+
+Part of these instructions are based on https://www.chromium.org/developers/androidwebview/android-webview-beta
 
 Latest version of Bromite SystemWebView can be found [here](https://www.bromite.org/system_web_view), other versions are in [Releases](https://github.com/bromite/bromite/releases)). The package name is the same as the one of Chromium's SystemWebView because otherwise Android would not allow using it.
 Once installed Bromite's SystemWebView you can select it as a WebView provider.
 
-# With root
+# With root or TWRP
 
-To change WebView Provider, first enable Android developers options and then change the WebView Implementation:
+* go to the webview folder `/system/app/webview`
+* cut the `webview.apk` file and store it on your SD card for backup purposes
+* copy the Bromite SystemWebview apk there
+* reboot phone
+* install Bromite webview apk (no conflicts will be shown now)
 
-* choose Developer options
-* select WebView implementation (see figure; you will see a Chromium WebView there)
-<img src="https://www.chromium.org/_/rsrc/1484162575530/developers/androidwebview/android-webview-beta/screen.png" width="300"/>
+The apps that need the webview will crash if you do not install the apk after rebooting.
 
 # Without root
 
