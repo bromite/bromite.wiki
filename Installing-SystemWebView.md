@@ -19,4 +19,8 @@ The apps that need the webview will crash if you do not install the apk after re
 
 # Without root
 
-Use [Debloater](https://forum.xda-developers.com/android/software/debloater-remove-carrier-bloat-t2998294) to freeze Google's WebView on a non-rooted device, then install Bromite's WebView.
+* on Windows you can use [Debloater](https://forum.xda-developers.com/android/software/debloater-remove-carrier-bloat-t2998294) to freeze Google's WebView on a non-rooted device, then install Bromite's WebView.
+
+# Verifying
+
+You can verify that Bromite's SystemWebView is being used with an app like [WebView Test](https://play.google.com/store/apps/details?id=com.snc.test.webview2&hl=en_US)
