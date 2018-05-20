@@ -2,8 +2,6 @@ The idea of installing Bromite's WebView is to have all apps (and Android itself
 
 **BEWARE:** this is not an officially supported procedure, it may or may not work. Be prepared to restore original SystemWebView if something goes wrong.
 
-Part of these instructions are based on https://www.chromium.org/developers/androidwebview/android-webview-beta
-
 Latest version of Bromite SystemWebView can be found [here](https://www.bromite.org/system_web_view), other versions are in [Releases](https://github.com/bromite/bromite/releases)). The package name is the same as the one of Chromium's SystemWebView because otherwise Android would not allow using it.
 Once installed Bromite's SystemWebView you can select it as a WebView provider.
 
@@ -19,8 +17,24 @@ The apps that need the webview will crash if you do not install the apk after re
 
 # Without root
 
+Quoting [this 25 Jan 2018 post from a Chromium dev](https://groups.google.com/a/chromium.org/d/msg/android-webview-dev/apA8HXJpGr0/gqAaDdCyAQAJ):
+> if you find a way to replace the WebView on a real
+device without root and without reflashing it with a custom system image,
+that would be a serious security bug that we would need to fix. There's
+intentionally no way to do this: on a regular "user" build of android (as
+opposed to the userdebug/eng variants) all WebView implementation packages
+must be listed in the system image's configuration and each one must either
+be preinstalled in the system image, or signed with a specifically
+designated key, to be permitted.
+>
+
+Current suggested approach:
 * on Windows you can use [Debloater](https://forum.xda-developers.com/android/software/debloater-remove-carrier-bloat-t2998294) to freeze Google's WebView on a non-rooted device, then install Bromite's WebView.
 
 # Verifying
 
 You can verify that Bromite's SystemWebView is being used with an app like [WebView Test](https://play.google.com/store/apps/details?id=com.snc.test.webview2&hl=en_US)
+
+## Chromium related pages
+* https://www.chromium.org/developers/androidwebview/android-webview-beta
+* [official instructions to install a (Chromium) SystemWebView](https://www.chromium.org/developers/how-tos/build-instructions-android-webview#TOC-Installing-onto-the-device)
