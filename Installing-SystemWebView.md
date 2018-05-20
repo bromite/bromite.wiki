@@ -2,8 +2,14 @@ The idea of installing Bromite's WebView is to have all apps (and Android itself
 
 **BEWARE:** this is not an officially supported procedure, it may or may not work. Be prepared to restore original SystemWebView if something goes wrong.
 
-Latest version of Bromite SystemWebView can be found [here](https://www.bromite.org/system_web_view), other versions are in [Releases](https://github.com/bromite/bromite/releases)). The package name is the same as the one of Chromium's SystemWebView because otherwise Android would not allow using it.
-Once installed Bromite's SystemWebView you can select it as a WebView provider.
+Latest version of Bromite SystemWebView can be found [here](https://www.bromite.org/system_web_view), other versions are in [Releases](https://github.com/bromite/bromite/releases)).
+
+## About the package name
+
+Once installed Bromite's SystemWebView you can select it as a WebView provider (on rooted devices).
+Changing the package name does not make installation easier/possible; see [bug 492514](https://bugs.chromium.org/p/chromium/issues/detail?id=492514) for details.
+
+The default package name is `com.android.webview`.
 
 # With root or TWRP
 
@@ -30,6 +36,10 @@ designated key, to be permitted.
 
 Current suggested approach:
 * on Windows you can use [Debloater](https://forum.xda-developers.com/android/software/debloater-remove-carrier-bloat-t2998294) to freeze Google's WebView on a non-rooted device, then install Bromite's WebView.
+
+# With MonoChrome
+
+If you have Nougat and above you can install the MonoChrome build which includes a SystemWebView provider; same restrictions as root use apply.
 
 # Verifying
 
