@@ -48,3 +48,4 @@ You can verify that Bromite's SystemWebView is being used with an app like [WebV
 ## Chromium related pages
 * [WebView Beta](https://www.chromium.org/developers/androidwebview/android-webview-beta)
 * [Official instructions to install a (Chromium) SystemWebView](https://www.chromium.org/developers/how-tos/build-instructions-android-webview#TOC-Installing-onto-the-device)
+* [Android system Webview installed but not used by apps](https://android.stackexchange.com/a/139415)
