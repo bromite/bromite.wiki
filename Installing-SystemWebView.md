@@ -39,12 +39,12 @@ Current suggested approach:
 
 # With MonoChrome
 
-If you have Nougat and above you can install the MonoChrome build which includes a SystemWebView provider; same restrictions as root use apply.
+If you have Nougat and above you can install the MonoChrome build which includes a SystemWebView provider; on non-rooted devices the WebView will not be select-able.
 
 # Verifying
 
 You can verify that Bromite's SystemWebView is being used with an app like [WebView Test](https://play.google.com/store/apps/details?id=com.snc.test.webview2&hl=en_US)
 
 ## Chromium related pages
-* https://www.chromium.org/developers/androidwebview/android-webview-beta
-* [official instructions to install a (Chromium) SystemWebView](https://www.chromium.org/developers/how-tos/build-instructions-android-webview#TOC-Installing-onto-the-device)
+* [WebView Beta](https://www.chromium.org/developers/androidwebview/android-webview-beta)
+* [Official instructions to install a (Chromium) SystemWebView](https://www.chromium.org/developers/how-tos/build-instructions-android-webview#TOC-Installing-onto-the-device)
