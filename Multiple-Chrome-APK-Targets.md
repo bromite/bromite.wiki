@@ -22,4 +22,5 @@ But system linker supports crazy linker features now anyways.
 Note: These instructions use chrome_public_apk, but either of the other two targets can be substituted.
 Note: These targets are actually the open-source equivalents to the closed-source targets that get shipped to the Play Store.
 
+
 https://chromium.googlesource.com/chromium/src/+/lkcr/docs/android_build_instructions.md#Multiple-Chrome-APK-Targets
