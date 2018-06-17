@@ -2,3 +2,6 @@ Since release 67.0.3396.88 it is possible to enable [DNS-over-HTTPS](https://en.
 
 The flag is available under `chrome://flags`, as per screenshots:
 
+<img src="https://github.com/bromite/bromite/wiki/images/chrome_flags.png" width="400"/>
+
+<img src="https://github.com/bromite/bromite/wiki/images/doh_flag.png" width="400"/>
