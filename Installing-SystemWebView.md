@@ -45,6 +45,21 @@ If you have Nougat and above you can install the MonoChrome build which includes
 
 You can verify that Bromite's SystemWebView is being used with an app like [WebView Test](https://play.google.com/store/apps/details?id=com.snc.test.webview2&hl=en_US)
 
+# Troubleshooting
+
+If you get an error `couldn't find "libwebviewchromium.so"`:
+```
+06-21 22:15:19.531 E/WebViewFactory(9456): Caused by: java.lang.UnsatisfiedLinkError: dalvik.system.PathClassLoader[DexPathList[[zip file "/system/app/webview/webview.apk"],nativeLibraryDirectories=[/system/app/webview/lib/arm64, /system/app/webview/webview.apk!/lib/arm64-v8a, /system/lib64, /system/vendor/lib64, /system/lib64, /system/vendor/lib64]]] couldn't find "libwebviewchromium.so"
+```
+
+Then you can follow these steps to fix it:
+* using `apktool` open the SystemWebView apk and extract `libwebviewchromium.so` from `/lib/arm64-v8a` (for 64-bit devices only)
+* using a file explorer with root access make sure the directory `/system/app/webview/lib/arm64/` exists
+* place the copied `libwebviewchromium.so` inside such directory
+* finally, delete the stock SystemWebView of your ROM (some devices besides having the apk may contain a directory called `oat`, which also needs to be deleted)
+* paste the new Bromite SystemWebView in place
+* reboot and verify that installation was successful
+
 # Chromium related pages
 * [WebView Beta](https://www.chromium.org/developers/androidwebview/android-webview-beta)
 * [Official instructions to install a (Chromium) SystemWebView](https://www.chromium.org/developers/how-tos/build-instructions-android-webview#TOC-Installing-onto-the-device)
