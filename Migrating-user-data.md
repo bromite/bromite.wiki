@@ -1,6 +1,6 @@
-It is possible to migrate user data (bookmarks etc) from Chrome/Chromium/older Bromite to a more recent Bromite.
+It is possible to migrate user data (bookmarks etc) from Chrome/Chromium/older Bromite to a different version of Bromite.
 
-**DISCLAIMER:** no guarantees, this is not an officially supported operation although some users report it working
+**DISCLAIMER:** there are no guarantees that this procedure will always work, this is not an officially supported operation and sometimes there might be breaking changes in the data files' format that prevent this from being possible at all.
 
 # With root
 
