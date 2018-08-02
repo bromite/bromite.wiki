@@ -37,10 +37,6 @@ designated key, to be permitted.
 Current suggested approach:
 * on Windows you can use [Debloater](https://forum.xda-developers.com/android/software/debloater-remove-carrier-bloat-t2998294) to freeze Google's WebView on a non-rooted device, then install Bromite's WebView.
 
-# Use via MonoChrome
-
-If you have Nougat and above you can install the MonoChrome build which includes a SystemWebView provider; on non-rooted devices the WebView will not be select-able.
-
 # Verifying installation
 
 You can verify that Bromite's SystemWebView is being used with an app like [WebView Test](https://play.google.com/store/apps/details?id=com.snc.test.webview2&hl=en_US)
