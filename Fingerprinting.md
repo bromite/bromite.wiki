@@ -13,6 +13,8 @@ Current features of Bromite which have impact (negative/positive) on browser fin
 * https://hal.inria.fr/hal-01527580/file/fprandom-essos17.pdf
 * http://www.www2015.it/documents/proceedings/proceedings/p820.pdf
 * http://www.gsd.inesc-id.pt/~mpc/pubs/fingerprinting-trustcom2016.pdf
+* [Tracking Mobile Web Users Through Motion Sensors: Attacks and Defenses](https://pdfs.semanticscholar.org/aeb3/fc01c0c834b9d64c3cf5c3a1e0e499326dbb.pdf)
+* [Smartphone Fingerprinting Via Motion Sensors: Analyzing Feasibility at Large-Scale and Studying Real Usage Patterns](https://arxiv.org/pdf/1605.08763.pdf)
 
 # Leakage/tracking tests
 
