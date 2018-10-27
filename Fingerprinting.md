@@ -22,6 +22,7 @@ Current features of Bromite which have impact (negative/positive) on browser fin
 * https://browserleaks.com/ (most complete/friendly)
 * https://panopticlick.eff.org/
 * https://audiofingerprint.openwpm.com/
+* http://webkay.robinlinus.com/
 
 # Extensions against fingerprinting
 
