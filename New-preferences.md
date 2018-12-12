@@ -1,7 +1,7 @@
 Some Bromite features are controlled via new preferences, namely:
 
+* Privacy -> [Proxy configuration](./ProxyConfiguration)
 * Privacy -> Do not persist tabs across sessions
-* Privacy -> Hide NTP tiles
 * Privacy -> Disable custom intents
 * Site settings -> Cookies -> Keep cookies only until you quit your browser
 
