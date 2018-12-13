@@ -101,6 +101,7 @@ Auto-detect performs the following attempts in sequence:
 > 
 > For more details, also check out this comment:
 http://code.google.com/p/chromium/issues/detail?id=18575#c20
+
 (from https://github.com/chromium/chromium/blob/71.0.3578.88/net/proxy_resolution/pac_file_decider.cc#L48)
 
 Read more about Proxy auto-config using WPAD in Chromium: https://chromium.googlesource.com/chromium/src/+/HEAD/docs/proxy_auto_config.md
