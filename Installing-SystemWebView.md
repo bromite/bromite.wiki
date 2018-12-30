@@ -7,7 +7,7 @@ Latest version of Bromite SystemWebView can be found [here](https://www.bromite.
 # About the package name
 
 Once installed Bromite's SystemWebView you can select it as a WebView provider (on rooted devices).
-Changing the package name does not make installation easier/possible; see [bug 492514](https://bugs.chromium.org/p/chromium/issues/detail?id=492514) for details.
+Changing the package name does not make installation easier/possible; see [bug 492514](https://bugs.chromium.org/p/chromium/issues/detail?id=492514) and https://codereview.webrtc.org/1154333002/ for details.
 
 The default package name is `com.android.webview`.
 
