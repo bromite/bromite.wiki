@@ -4,6 +4,8 @@ The idea of installing Bromite's WebView is to have all apps (and Android itself
 
 Latest version of Bromite SystemWebView can be found [here](https://www.bromite.org/system_web_view), other versions are in [Releases](https://github.com/bromite/bromite/releases).
 
+<img src="https://github.com/bromite/bromite/wiki/images/bromite_systemwebview.png" width="400"/>
+
 # About the package name
 
 Once installed Bromite's SystemWebView you can select it as a WebView provider (on rooted devices).
