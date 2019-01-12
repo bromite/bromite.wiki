@@ -1,29 +1,28 @@
-The idea of installing Bromite's WebView is to have all apps (and Android itself) use Bromite's features as well.
+The idea of installing Bromite SystemWebView is to have all apps (and Android itself) use Bromite's features as well.
 
 **BEWARE:** this is not an officially supported procedure, it may or may not work. Be prepared to restore original SystemWebView if something goes wrong.
 
-Latest version of Bromite SystemWebView can be found [here](https://www.bromite.org/system_web_view), other versions are in [Releases](https://github.com/bromite/bromite/releases).
-
-<img src="https://github.com/bromite/bromite/wiki/images/bromite_systemwebview.png" width="400"/>
+Latest version of Bromite SystemWebView can be found [here](https://www.bromite.org/system_web_view), older versions are available in [Releases](https://github.com/bromite/bromite/releases).
 
 # About the package name
 
-Once installed Bromite's SystemWebView you can select it as a WebView provider (on rooted devices).
 Changing the package name does not make installation easier/possible; see [bug 492514](https://bugs.chromium.org/p/chromium/issues/detail?id=492514) and https://codereview.webrtc.org/1154333002/ for details.
 
-The default package name is `com.android.webview`.
+The default package name for a SystemWebView is `com.android.webview` and Bromite SystemWebView uses it as well.
 
-# Installation with root or TWRP
+# Installation options
 
-* go to the webview folder `/system/app/webview`
+## Installation with root or TWRP
+
+* go to the webview folder in `/system/app/webview`
 * cut the `webview.apk` file and store it on your SD card for backup purposes
-* copy the Bromite SystemWebview apk there
+* copy the Bromite SystemWebview apk there and rename it as `webview.apk`
 * reboot phone
-* install Bromite webview apk (no conflicts will be shown now)
+* install Bromite webview apk (this is not optional and serves to make conflicts stop showing)
 
-The apps that need the webview will crash if you do not install the apk after rebooting.
+The apps that need the webview will crash if you do not install the Bromite SystemWebView apk after rebooting.
 
-# Installation without root
+## Installation without root
 
 Quoting [this 25 Jan 2018 post from a Chromium dev](https://groups.google.com/a/chromium.org/d/msg/android-webview-dev/apA8HXJpGr0/gqAaDdCyAQAJ):
 > if you find a way to replace the WebView on a real
@@ -36,12 +35,30 @@ be preinstalled in the system image, or signed with a specifically
 designated key, to be permitted.
 >
 
-Current suggested approach:
-* on Windows you can use [Debloater](https://forum.xda-developers.com/android/software/debloater-remove-carrier-bloat-t2998294) to freeze Google's WebView on a non-rooted device, then install Bromite's WebView.
+As per the explanation above, the only options available without root are:
+* disable the preinstalled one
+* flash a custom system image (ROM)
+
+These approaches can only work if the Android SystemWebView is not present, since Bromite SystemWebView uses the same package name and APK signature verification would fail otherwise.
+
+They can also work only if the there is no pinned signature for `com.android.webview` in the ROM, which is the standard for AOSP and other ROMs.
+
+### Disable preinstalled SystemWebView
+
+The current suggested approach is:
+* use [Debloater](https://forum.xda-developers.com/android/software/debloater-remove-carrier-bloat-t2998294) (or a similar app if you do not run Windows) to freeze Google's SystemWebView on a non-rooted device, then install Bromite SystemWebView that will work as an user app.
+
+### Flashing a custom ROM
+Another possible approach is:
+* modify the stock ROM to remove the Android SystemWebView, then flash the modified stock ROM and install Bromite SystemWebView as an user app
 
 # Verifying installation
 
-You can verify that Bromite's SystemWebView is being used with an app like [WebView Test](https://play.google.com/store/apps/details?id=com.snc.test.webview2&hl=en_US)
+After Bromite SystemWebView has been installed you can select it as a WebView provider.
+
+<img src="https://github.com/bromite/bromite/wiki/images/bromite_systemwebview.png" width="400"/>
+
+You can also verify that Bromite SystemWebView is being used with an app like [WebView Test](https://play.google.com/store/apps/details?id=com.snc.test.webview2&hl=en_US)
 
 # Troubleshooting
 
