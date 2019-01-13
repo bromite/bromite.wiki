@@ -18,7 +18,7 @@ The default package name for a SystemWebView is `com.android.webview` and Bromit
 * cut the `webview.apk` file and store it on your SD card for backup purposes
 * copy the Bromite SystemWebview apk there and rename it as `webview.apk`
 * reboot phone
-* install Bromite webview apk (this is not optional and serves to make conflicts stop showing)
+* install the Bromite SystemWebview apk file as you would for any other app
 
 The apps that need the webview will crash if you do not install the Bromite SystemWebView apk after rebooting.
 
