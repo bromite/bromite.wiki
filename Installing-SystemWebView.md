@@ -56,7 +56,14 @@ adb shell "pm list packages | grep webview"
 
 # Installation options
 
-## Installation with root or TWRP
+## Installation with root and SystemAppMover
+
+You can use [/system/app mover](https://f-droid.org/en/packages/de.j4velin.systemappmover/) to convert the Bromite SystemWebView APK to a system app. After rebooting, the app must be installed again on top of the system app. 
+
+Animation of the procedure:
+![Bromite System Webview installation on Android Pie](https://imgoat.com/uploads/ecca5b6365/184874.gif)
+
+## Installation with root file manager or TWRP
 
 * go to the webview folder in `/system/app/webview`
 * cut the `webview.apk` file and store it on your SD card for backup purposes
