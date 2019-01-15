@@ -10,6 +10,50 @@ Changing the package name does not make installation easier/possible; see [bug 4
 
 The default package name for a SystemWebView is `com.android.webview` and Bromite SystemWebView uses it as well.
 
+# Verifying allowed webview packages
+
+1. `adb pull /system/framework/framework-res.apk`
+2. `aapt d xmltree framework-res.apk res/xml/config_webview_packages.xml`
+
+At this point you will see an output like:
+```
+E: webviewproviders (line=20)
+  E: webviewprovider (line=21)
+    A: availableByDefault=(type 0x12)0xffffffff
+    A: description="Chrome Stable" (Raw: "Chrome Stable")
+    A: packageName="com.android.chrome" (Raw: "com.android.chrome")
+  E: webviewprovider (line=24)
+    A: availableByDefault=(type 0x12)0xffffffff
+    A: description="Google WebView" (Raw: "Google WebView")
+    A: isFallback=(type 0x12)0xffffffff
+    A: packageName="com.google.android.webview" (Raw: "com.google.android.webview")
+  E: webviewprovider (line=27)
+    A: description="Chrome Beta" (Raw: "Chrome Beta")
+    A: packageName="com.chrome.beta" (Raw: "com.chrome.beta")
+    E: signature (line=28)
+      C: "MIIDw...=="
+  E: webviewprovider (line=30)
+    A: description="Chrome Dev" (Raw: "Chrome Dev")
+    A: packageName="com.chrome.dev" (Raw: "com.chrome.dev")
+    E: signature (line=31)
+      C: "MIIDw...="
+  E: webviewprovider (line=33)
+    A: description="Chrome Canary" (Raw: "Chrome Canary")
+    A: packageName="com.chrome.canary" (Raw: "com.chrome.canary")
+    E: signature (line=34)
+      C: "MIIDw...="
+  E: webviewprovider (line=36)
+    A: description="Chrome Debug" (Raw: "Chrome Debug")
+    A: packageName="com.google.android.apps.chrome" (Raw: "com.google.android.apps.chrome")
+```
+
+You can install Bromite SystemWebView only if the above output contains a `packagename="com.android.webview"` **without** a corresponding `E: signature` block, and if there is no `com.android.webview` package already installed.
+
+In order to verify which webview packages are installed you can run:
+```
+adb shell "pm list packages | grep webview"
+```
+
 # Installation options
 
 ## Installation with root or TWRP
