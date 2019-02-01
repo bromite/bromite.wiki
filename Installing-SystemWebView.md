@@ -1,6 +1,6 @@
 The idea of installing Bromite SystemWebView is to have all apps (and Android itself) use Bromite's features as well.
 
-**BEWARE:** this is not an officially supported procedure, it may or may not work. Be prepared to restore original SystemWebView if something goes wrong.
+**BEWARE:** this is not an officially supported procedure, it may or may not work. Be prepared to restore original SystemWebView if something goes wrong. The procedure here described **does not work** on Android Pie 9.0
 
 Latest version of Bromite SystemWebView can be found [here](https://www.bromite.org/system_web_view), older versions are available in [Releases](https://github.com/bromite/bromite/releases).
 
