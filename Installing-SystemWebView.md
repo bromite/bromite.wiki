@@ -1,6 +1,6 @@
 The idea of installing Bromite SystemWebView is to have all apps (and Android itself) use Bromite's features as well.
 
-**BEWARE:** this is not an officially supported procedure, it may or may not work. Be prepared to restore original SystemWebView if something goes wrong. The procedure here described **does not work** on Android Pie 9.0
+**BEWARE:** this is not an officially supported procedure, it may or may not work. Be prepared to restore original SystemWebView if something goes wrong.
 
 Latest version of Bromite SystemWebView can be found [here](https://www.bromite.org/system_web_view), older versions are available in [Releases](https://github.com/bromite/bromite/releases).
 
@@ -65,7 +65,7 @@ Animation of the procedure:
 
 ## Installation with root file manager or TWRP
 
-* go to the webview folder in `/system/app/webview`
+* go to the webview directory in `/system/app/webview` (if you do not have such directory, this procedure will not work)
 * cut the `webview.apk` file and store it on your SD card for backup purposes
 * copy the Bromite SystemWebview apk there and rename it as `webview.apk`
 * make sure the permissions of `webview.apk` are `0644` (should be by default)
