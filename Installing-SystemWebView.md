@@ -56,6 +56,8 @@ adb shell "pm list packages | grep webview"
 
 # Installation options
 
+**NOTE:** installing the APK in the `/system` partition will break [SafetyNet](https://developer.android.com/training/safetynet).
+
 ## Installation with root and SystemAppMover
 
 You can use [/system/app mover](https://f-droid.org/en/packages/de.j4velin.systemappmover/) to convert the Bromite SystemWebView APK to a system app. After rebooting, the app must be installed again on top of the system app. 
