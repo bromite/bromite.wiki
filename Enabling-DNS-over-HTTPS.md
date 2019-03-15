@@ -2,8 +2,6 @@ Since [release 67.0.3396.88](https://github.com/bromite/bromite/releases/tag/67.
 
 The suggested choice is [Cloudflare](https://developers.cloudflare.com/1.1.1.1/dns-over-https/).
 
-**NOTE:** DNS-over-HTTPS does not work when using a custom [proxy configuration](./ProxyConfiguration)
-
 The flag is available under `chrome://flags`, as per screenshots:
 
 <img src="https://github.com/bromite/bromite/wiki/images/chrome_flags.png" width="400"/>
@@ -15,3 +13,8 @@ The flag is available under `chrome://flags`, as per screenshots:
 You can verify whether you are using Cloudflare DNS-over-HTTPS via:
 
 * https://1.1.1.1/help
+
+# Limitations
+
+* DNS-over-HTTPS does not work when using a custom [proxy configuration](./ProxyConfiguration)
+* DNS-over-HTTPS will fallback to regular DNS queries in case of failures
