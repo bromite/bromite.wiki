@@ -17,4 +17,4 @@ You can verify whether you are using Cloudflare DNS-over-HTTPS via:
 # Limitations
 
 * DNS-over-HTTPS does not work when using a custom [proxy configuration](./ProxyConfiguration)
-* DNS-over-HTTPS will fallback to regular DNS queries in case of failures
+* DNS-over-HTTPS will automatically fallback to regular DNS queries in case of failures; this is disabled starting from version `73.0.3683.79`
