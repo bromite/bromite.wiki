@@ -8,8 +8,15 @@ The proxy configuration page is available under Settings -> Privacy -> Proxy con
 
 <img src="https://github.com/bromite/bromite/wiki/images/proxy_configuration.png" width="400"/>
 
-The proxy lists must be specified in [PAC format](https://developer.mozilla.org/en-US/docs/Web/HTTP/Proxy_servers_and_tunneling/Proxy_Auto-Configuration_(PAC)_file#Description).
+The proxy lists must be specified in [PAC format](https://developer.mozilla.org/en-US/docs/Web/HTTP/Proxy_servers_and_tunneling/Proxy_Auto-Configuration_(PAC)_file#Description); you will use PAC rules and not PAC scripts.
 
+## Examples
+
+```
+PROXY w3proxy.netscape.com:8080; PROXY mozilla.netscape.com:8081
+PROXY w3proxy.netscape.com:8080; PROXY mozilla.netscape.com:8081; DIRECT
+PROXY w3proxy.netscape.com:8080; SOCKS socks:1080
+```
 # Bypass rules
 
 Bypass rules are used to describe the set of URLs that should bypass the use of a proxy.
