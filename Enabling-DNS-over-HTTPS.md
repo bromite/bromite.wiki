@@ -1,6 +1,6 @@
 Since [release 67.0.3396.88](https://github.com/bromite/bromite/releases/tag/67.0.3396.88) it is possible to enable [DNS-over-HTTPS](https://en.wikipedia.org/wiki/DNS_over_HTTPS).
 
-The suggested choice is [Cloudflare](https://developers.cloudflare.com/1.1.1.1/dns-over-https/).
+This feature is disabled by default.
 
 The flag is available under `chrome://flags`, as per screenshots:
 
@@ -10,9 +10,9 @@ The flag is available under `chrome://flags`, as per screenshots:
 
 # Verify
 
-You can verify whether you are using Cloudflare DNS-over-HTTPS via:
+You can verify your current active DNS settings with:
 
-* https://1.1.1.1/help
+https://www.dnsleaktest.com
 
 # Limitations
 
