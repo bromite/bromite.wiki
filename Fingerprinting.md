@@ -1,9 +1,11 @@
-Bromite does not address fingerprinting in any particular way (e.g. spoofing), but rather aims at reducing leaked information.
+Bromite aims at reducing leaked information and in some cases it randomises high-entropy measured values to prevent precise fingerprinting.
 
-Current features of Bromite which have impact (negative/positive) on browser fingerprinting:
+Current features of Bromite which have impact on browser fingerprinting:
 * no battery API information is returned
-* User-Agent does not contain phone model and build identifier
-* some Canvas and AudioContext functions are disabled
+* User-Agent does not contain phone model and build identifier but rather a hard-coded model
+* some AudioContext functions are disabled
+* sub-channel color data for canvas and WebGL canvas is randomised
+* rectangle and text measurements are randomised
 
 # Further reads
 
