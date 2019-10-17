@@ -4,6 +4,8 @@ The idea of installing Bromite SystemWebView is to have all apps (and Android it
 
 Latest version of Bromite SystemWebView can be found [here](https://www.bromite.org/system_web_view), older versions are available in [Releases](https://github.com/bromite/bromite/releases).
 
+The SystemWebView has had adblocking capabilities from version 72.0.3626.120 up to 76.0.3809.129; current version no more has such capabilities.
+
 # About the package name
 
 Changing the package name does not make installation easier/possible; see [bug 492514](https://bugs.chromium.org/p/chromium/issues/detail?id=492514) and https://codereview.webrtc.org/1154333002/ for details.
