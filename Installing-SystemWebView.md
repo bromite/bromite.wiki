@@ -4,7 +4,9 @@ The idea of installing Bromite SystemWebView is to have all apps (and Android it
 
 Latest version of Bromite SystemWebView can be found [here](https://www.bromite.org/system_web_view), older versions are available in [Releases](https://github.com/bromite/bromite/releases).
 
-The SystemWebView has had adblocking capabilities from version 72.0.3626.120 up to 76.0.3809.129; current version no more has such capabilities.
+The SystemWebView has had adblocking capabilities from version 72.0.3626.120 up to 76.0.3809.129; current version no more has such capabilities due to upstream changes related to NetworkService.
+
+Android 10 is not yet supported upstream: https://groups.google.com/a/chromium.org/forum/m/#!topic/android-webview-dev/Y8FIRqJCCNA
 
 # About the package name
 
@@ -77,6 +79,7 @@ Animation of the procedure:
 * install the Bromite SystemWebview apk file as you would for any other app
 
 The apps that need the webview will crash if you do not install the Bromite SystemWebView apk after rebooting.
+Once the installation is complete it will be possible to update the SystemWebView without root.
 
 ## Installation without root
 
