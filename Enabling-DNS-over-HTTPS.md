@@ -2,15 +2,22 @@ Since [release 67.0.3396.88](https://github.com/bromite/bromite/releases/tag/67.
 
 This feature is disabled by default.
 
-The flag is available under `chrome://flags`, as per screenshots:
+Enable DoH from Settings -> Privacy -> Secure DNS and then enter one or more space-separated DoH template URLs.
 
-<img src="https://github.com/bromite/bromite/wiki/images/chrome_flags.png" width="400"/>
+If the URL contains `{dns}` then GET requests will be issued (otherwise the default are POST requests).
 
-<img src="https://github.com/bromite/bromite/wiki/images/doh_flag.png" width="400"/>
+List of some public resolvers (in no specific order and with no endorsement):
+
+* AdGuard: `https://dns.adguard.com/dns-query`
+* Quad9: `https://9.9.9.9/dns-query`
+* Google: `https://dns.google/dns-query`
+* Cloudflare: `https://cloudflare-dns.com/dns-query`
+
+A more extensive list is maintained by the DNS Privacy Project: https://dnsprivacy.org/wiki/display/DP/DNS+Privacy+Public+Resolvers
 
 # Verify
 
-You can verify your current active DNS settings with:
+You can verify your current active DNS resolver with:
 
 https://www.dnsleaktest.com
 
@@ -18,3 +25,10 @@ https://www.dnsleaktest.com
 
 * DNS-over-HTTPS does not work when using a custom [proxy configuration](./ProxyConfiguration)
 * DNS-over-HTTPS will automatically fallback to regular DNS queries in case of failures; this is disabled starting from version `73.0.3683.79`
+
+# History
+* the feature was available as a flag until version `78.0.3904.114`
+
+<img src="https://github.com/bromite/bromite/wiki/images/chrome_flags.png" width="400"/>
+
+<img src="https://github.com/bromite/bromite/wiki/images/doh_flag.png" width="400"/>
