@@ -28,7 +28,3 @@ https://www.dnsleaktest.com
 
 # History
 * the feature was available as a flag until version `78.0.3904.114`
-
-<img src="https://github.com/bromite/bromite/wiki/images/chrome_flags.png" width="400"/>
-
-<img src="https://github.com/bromite/bromite/wiki/images/doh_flag.png" width="400"/>
