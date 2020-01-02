@@ -2,6 +2,8 @@
 
 Since v77 Bromite uses [Chromium subresource filter](https://github.com/chromium/chromium/tree/master/components/subresource_filter) with the full filter lists mentioned in the README.
 
+This engine does not currently support CSS rules.
+
 ## Update mechanism
 
 The Bromite AdBlock Update Service checks at startup (after 5 seconds) and periodically (every 2 weeks) if new Bromite filters are published; if no new filters are available (checked via `Last-Modified` header) then update is skipped.
