@@ -8,11 +8,10 @@ Any recently visited search engines which implements [OpenSearch](https://develo
 
 This is a feature provided upstream by Chromium and Bromite does not change any aspect of it.
 
-# Default list
+# List of pre-defined search engines
 
-Bromite has a custom default selection of search engines which are selected as being:
-* backed by a company
-* accountable
-* with a respectful privacy policy
+Bromite adds the following search engines to the pre-defined available ones from Chromium:
+* an English language version of Google Search
+* Qwant
 
-Regardless of Bromite default selection of search engines you can add any other search engine as explained in previous paragraph.
+Regardless of Bromite default selection of search engines you can add any other search engine as explained in previous paragraph; no new search engines will be added and there has never been nor will be any sponsorship/partnership with any search engine company.
