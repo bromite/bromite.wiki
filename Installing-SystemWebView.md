@@ -6,8 +6,6 @@ Latest version of Bromite SystemWebView can be found [here](https://www.bromite.
 
 The SystemWebView has had adblocking capabilities from version 72.0.3626.120 up to 76.0.3809.129; current version no more has such capabilities due to upstream changes related to NetworkService.
 
-Android 10 is not yet supported upstream: https://groups.google.com/a/chromium.org/forum/m/#!topic/android-webview-dev/Y8FIRqJCCNA
-
 # About the package name
 
 Changing the package name does not make installation easier/possible; see [bug 492514](https://bugs.chromium.org/p/chromium/issues/detail?id=492514) and https://codereview.webrtc.org/1154333002/ for details.
