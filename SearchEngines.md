@@ -12,7 +12,7 @@ You can add any search engine which implements [OpenSearch](https://developer.mo
 2. Perform a search.
 3. The search engine can now be selected as a default.
 
-This is a feature provided upstream by Chromium and Bromite does not change any aspect of it.
+This is a feature provided upstream by Chromium and Bromite does not change any aspect of it; Chromium supports only POST search requests.
 
 # List of pre-defined search engines
 
