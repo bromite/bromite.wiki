@@ -6,7 +6,7 @@ This engine does not currently support CSS rules.
 
 ## Update mechanism
 
-The Bromite AdBlock Update Service checks at startup (after 5 seconds) and periodically (every 2 weeks) if new Bromite filters are published; if no new filters are available (checked via `Last-Modified` header) then update is skipped.
+The Bromite AdBlock Update Service checks at startup (after 5 seconds) and periodically (every week) if new Bromite filters are published; if no new filters are available (checked via `Last-Modified` header) then update is skipped.
 
 Filters are downloaded from https://www.bromite.org/filters/ and they are published via https://github.com/bromite/filters
 
