@@ -1,0 +1,1 @@
+You can enable automatic updates via Settings -> About Bromite.
