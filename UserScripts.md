@@ -1,6 +1,6 @@
-Bromite has experimental [UserScript](https://www.chromium.org/developers/design-documents/user-scripts) support via a feature flag (`chrome://flags#enable-user-scripts`), currently disabled by default.
+Bromite has experimental [UserScript](https://www.chromium.org/developers/design-documents/user-scripts) support since version `94.0.4606.109`.
 
-Activation allows the use of [UserScripts](https://www.chromium.org/developers/design-documents/user-scripts); it is currently possible to add them in two ways:
+It is currently possible to add user scripts in two ways:
 * by selecting files from the picker in the settings
 * downloading the scripts and opening it from downloads (if ends with .user.js)
 The new imported scripts are disabled by default: they can be activated via the menu visible on the right.
