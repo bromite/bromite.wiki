@@ -8,9 +8,11 @@ The SystemWebView has had adblocking capabilities from version 72.0.3626.120 up 
 
 # About the package name
 
-Changing the package name does not make installation easier/possible; see [bug 492514](https://bugs.chromium.org/p/chromium/issues/detail?id=492514) and https://codereview.webrtc.org/1154333002/ for details.
+The package name for the Bromite SystemWebView is `org.bromite.webview`; until v97 the package name was `com.android.webview`.
 
-The default package name for a SystemWebView is `com.android.webview` and Bromite SystemWebView uses it as well.
+For information related to the SystemWebView package name see also:
+* [bug 492514](https://bugs.chromium.org/p/chromium/issues/detail?id=492514)
+* https://codereview.webrtc.org/1154333002/ for details.
 
 # Verifying allowed webview packages
 
@@ -49,7 +51,7 @@ E: webviewproviders (line=20)
     A: packageName="com.google.android.apps.chrome" (Raw: "com.google.android.apps.chrome")
 ```
 
-You can install Bromite SystemWebView only if the above output contains a `packagename="com.android.webview"` **without** a corresponding `E: signature` block, and if there is no `com.android.webview` package already installed.
+You can install Bromite SystemWebView only if the above output contains a `packagename="org.bromite.webview"` **with** the correct signature block or **without** a corresponding `E: signature` block (NOTE: without signature it will be **UNSECURE**).
 
 In order to verify which webview packages are installed you can run:
 ```
@@ -92,13 +94,7 @@ be preinstalled in the system image, or signed with a specifically
 designated key, to be permitted.
 >
 
-As per the explanation above, the only options available without root are:
-* disable the preinstalled one
-* flash a custom system image (ROM)
-
-These approaches can only work if the Android SystemWebView is not present, since Bromite SystemWebView uses the same package name and APK signature verification would fail otherwise.
-
-They can also work only if the there is no pinned signature for `com.android.webview` in the ROM, which is the standard for AOSP and other ROMs.
+As per the explanation above, the only options available without root is to flash a custom system image (ROM).
 
 ### Disable preinstalled SystemWebView
 
