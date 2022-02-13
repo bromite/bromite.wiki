@@ -60,7 +60,7 @@ MIIDbTCCAlWgAwIBAgIEHcsmjjANBgkqhkiG9w0BAQsFADBmMQswCQYDVQQGEwJERTEQMA4GA1UECBMH
 
 You can extract this yourself by using a command like:
 ```bash
-unzip -p SystemWebView.apk META-INF/CHROMIUM.RSA | openssl pkcs7 -in - -inform DER -print_certs
+unzip -p SystemWebView.apk META-INF/BROMITEK.RSA | openssl pkcs7 -in - -inform DER -print_certs
 ```
 
 The signature is the same for all official APKs provided by the Bromite project.
