@@ -53,6 +53,19 @@ E: webviewproviders (line=20)
 
 You can install Bromite SystemWebView only if the above output contains a `packagename="org.bromite.webview"` **with** the correct signature block or **without** a corresponding `E: signature` block (NOTE: without signature it will be **UNSECURE**).
 
+The correct signature for Bromite packages is:
+```
+MIIDVjCCAj6gAwIBAgIEUE4sQjANBgkqhkiG9w0BAQUFADBsMRAwDgYDVQQGEwdVbmtub3duMRAwDgYDVQQIEwdVbmtub3duMRAwDgYDVQQHEwdVbmtub3duMRAwDgYDVQQKEwdVbmtub3duMRAwDgYDVQQLEwdVbmtub3duMRAwDgYDVQQDEwdVbmtub3duMCAXDTEyMDkxMDE4MDY1OFoYDzIxMTIwOTExMTgwNjU4WjBsMRAwDgYDVQQGEwdVbmtub3duMRAwDgYDVQQIEwdVbmtub3duMRAwDgYDVQQHEwdVbmtub3duMRAwDgYDVQQKEwdVbmtub3duMRAwDgYDVQQLEwdVbmtub3duMRAwDgYDVQQDEwdVbmtub3duMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxKiIjV/QaTwbqN04frusEaAnlPxIzkt6Z6nHOsVKcQVcwfRCVEVZdCRCFKdSeGitOxJfmD2mur7WxiBIOo3Sv2kjYl0agnLVNfolJAJOplfJnk7GmozghLWg7cSggD1abSuwA1R7VYRhs1MnmI4dQ3uXeVFxenmq0YqhL19xlM7OAMmfDlHtVvAfRW865BioY3g2SJuEnOuFGjAJhLx57e8keApsngMv2hIV1cn43HxHZ6WhyUSNDBh3z8loNWXprSigLJcUMNgEuFkou306a/BVLRtVoM0stQ3ht9JlOhwFSvBOCkA9FGF4RrVX5nUUI6Q00ZEu3OuRNS/TV97ArwIDAQABMA0GCSqGSIb3DQEBBQUAA4IBAQCihoQxlIyYqvi96nQX+RDo2YG474fTi23NT2rGbV7hLYsGMARb6WVy2QHDrEFdEEIhOA72PAhuT0N1Yt4nHrfjMfHGyHu0M0qKRy9IZt96UK+/RlLRxExopxm3zEdHrd3BINOEANf2Vun1doo5kR6v1VBETK/M871XIJrvMaCP1FS5htMNzCM0V+BMLYeWpM7p2tpQFwEWTS+Bv+EVvidE8DtBoF6asb4NBXMW5buz0FP7cckf4ihNGC8yUYnKzJPSuPAXEw4tBajWoS5DuIY1+CHZERsdPU8X0dBYdqfum1Y9nSwtxd6VPutdqavZPKvjCIlSQ790sHT222pp428x
+```
+
+You can extract this yourself by using a command like:
+```bash
+unzip -p SystemWebView.apk META-INF/CHROMIUM.RSA | openssl pkcs7 -in - -inform DER -print_certs
+```
+
+The signature is the same for all official APKs provided by the Bromite project.
+
+## Installed SystemWebView packages
 In order to verify which webview packages are installed you can run:
 ```
 adb shell "pm list packages | grep webview"
