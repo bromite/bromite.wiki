@@ -1,4 +1,4 @@
-Bromite aims at reducing leaked information and in some cases it randomises high-entropy measured values to prevent precise fingerprinting.
+Bromite aims at reducing leaked information and in some cases it randomises high-entropy measured values to prevent precise fingerprinting; this means that websites you visit will find it harder to calculate the same fingerprint from your browser/device because it changes every time the document is rendered.
 
 Current features of Bromite which have impact on browser fingerprinting:
 * no battery API information is returned
@@ -20,7 +20,7 @@ Current features of Bromite which have impact on browser fingerprinting:
 
 # Leakage/tracking tests
 
-* https://www.bromite.org/detect - Bromite fingerprinting mitigations test page
+* https://www.bromite.org/detect - Bromite fingerprinting mitigations test page (not a score)
 * https://browserleaks.com/ (most complete/friendly)
 * https://panopticlick.eff.org/
 * https://audiofingerprint.openwpm.com/
