@@ -9,6 +9,7 @@ Current features of Bromite which have impact on browser fingerprinting:
 
 # Further reads
 
+* https://github.com/bslassey/privacy-budget
 * https://wiki.mozilla.org/Fingerprinting
 * https://www.chromium.org/Home/chromium-security/client-identification-mechanisms
 * More links here: https://amiunique.org/links
