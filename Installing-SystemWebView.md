@@ -4,7 +4,7 @@ The idea of installing Bromite SystemWebView is to have all apps (and Android it
 
 Latest version of Bromite SystemWebView can be found [here](https://www.bromite.org/system_web_view), older versions are available in [Releases](https://github.com/bromite/bromite/releases).
 
-The SystemWebView has had adblocking capabilities from version 72.0.3626.120 up to 76.0.3809.129; current version no more has such capabilities due to upstream changes related to NetworkService.
+The SystemWebView has had adblocking capabilities from version 72.0.3626.120 up to 76.0.3809.129; current version no more has such capabilities due to upstream changes related to NetworkService (see also https://github.com/bromite/bromite/issues/707).
 
 # About the package name
 
@@ -14,7 +14,13 @@ For information related to the SystemWebView package name see also:
 * [bug 492514](https://bugs.chromium.org/p/chromium/issues/detail?id=492514)
 * https://codereview.webrtc.org/1154333002/ for details.
 
-# Verifying allowed webview packages
+# Basic explanation of how SystemWebView installation works on Android
+
+If `org.bromite.webview` (or any other, like `com.android.webview`) is specified in your Android ROM **without a signature block** then any system package with that name can be used as a SystemWebView provider; packages that are purely user-installed will not be permitted this way, and subsequent package upgrades must have the matching signature of the initial one.
+
+Instead if the package is specified **with a signature block** then a purely user-installed WebView package can be used as SystemWebView provider; in such case the user-installed SystemWebView package will be usable if it has the right name and right signature (otherwise installation will fail).
+
+# Verifying allowed SystemWebView packages
 
 1. `adb pull /system/framework/framework-res.apk`
 2. `aapt d xmltree framework-res.apk res/xml/config_webview_packages.xml`
@@ -51,8 +57,11 @@ E: webviewproviders (line=20)
     A: packageName="com.google.android.apps.chrome" (Raw: "com.google.android.apps.chrome")
 ```
 
-You can install Bromite SystemWebView only if the above output contains a `packagename="org.bromite.webview"` **with** the correct signature block or **without** a corresponding `E: signature` block (NOTE: without signature it will be **UNSECURE**).
+You can install Bromite SystemWebView only if the above output contains a `packagename="org.bromite.webview"` **with** the correct signature block or **without** a corresponding `E: signature` block (NOTE: without signature it will be **UNSECURE** as any package with that name can be installed, see previous paragraph explaining how SystemWebView installation works on Android).
 
+**NOTE:** if you edit `res/xml/config_webview_packages.xml` and it becomes invalid the system will boot-loop. Care must be taken when editing that file and you will need to have a means to revert the changes in case anything wrong happens.
+
+## Bromite SystemWebView signature
 The correct signature for Bromite SystemWebView packages is:
 ```
 MIIDbTCCAlWgAwIBAgIEHcsmjjANBgkqhkiG9w0BAQsFADBmMQswCQYDVQQGEwJERTEQMA4GA1UECBMHVW5rbm93bjEPMA0GA1UEBxMGQmVybGluMRAwDgYDVQQKEwdCcm9taXRlMRAwDgYDVQQLEwdCcm9taXRlMRAwDgYDVQQDEwdjc2FnYW41MCAXDTE4MDExOTA3MjE1N1oYDzIwNjgwMTA3MDcyMTU3WjBmMQswCQYDVQQGEwJERTEQMA4GA1UECBMHVW5rbm93bjEPMA0GA1UEBxMGQmVybGluMRAwDgYDVQQKEwdCcm9taXRlMRAwDgYDVQQLEwdCcm9taXRlMRAwDgYDVQQDEwdjc2FnYW41MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtakjGj0eTavbBB2vWXj8KBixWn4zgXAKc+yGFu3SLEGF1VB5aJWwcMHxVI55yH/8M2eNnJP0BkSidfKgPVcm1sk/GrNEs9uk5sWod9byO5M5QWQmGP2REeTd6J0BVVVaMp2MZnqeR3Su3pwFzrSwTqIGyf8dkPSEz7ifj792+EeRNrov4oRQK7lIfqInzwc4d34wU069Lrw6m7J7HM0KbRYISsWMiYj025Qg+dTrtdWt7jbdcj7htW0eYyJoLd90+s43RWnOpENmWpcWv1EVPxUD4mCdV9idYwoHRIESpSu9IWvqDZp1VoRc43nLgsNfNBwmYdTkIaPiz1m7TBcr7QIDAQABoyEwHzAdBgNVHQ4EFgQUuWoGd7W7wMyQ1pOdjiMv10YHTR0wDQYJKoZIhvcNAQELBQADggEBAA7iw6eKz+T8HIpKDoDcX1Ywjn9JUzuCFu20LnsLzreO/Pog1xErYjdLAS7LTZokfbAnitBskO9QhV9BYkDiM0Qr5v2/HsJTtxa1mz9ywCcI36jblMyuXFj8tuwQI9/t9i+Fc3+bOFBV3t7djPo9qX1dIK0lZ6s8HcIhaCNdqm65fH+nWhC/H9djqC6qOtrkTiACKEcHQ4a/5dfROU0q0M4bS4YuiaAQWgjiGbik4LrZ8wZX1aqJCLt0Hs7MzXyyf0cRSO11FIOViHwzh6WTZGufq2J3YBFXPond8kLxkKL3LNezbi5yTcecxsbKQ6OS46CnIKcy/M8asSreLpoCDvw=
@@ -109,14 +118,9 @@ designated key, to be permitted.
 
 As per the explanation above, the only options available without root is to flash a custom system image (ROM).
 
-### Disable preinstalled SystemWebView
-
-The current suggested approach is:
-* use [Debloater](https://forum.xda-developers.com/android/software/debloater-remove-carrier-bloat-t2998294) (or a similar app if you do not run Windows) to freeze Google's SystemWebView on a non-rooted device, then install Bromite SystemWebView that will work as an user app.
-
 ### Flashing a custom ROM
-Another possible approach is:
-* modify the stock ROM to remove the Android SystemWebView, then flash the modified stock ROM and install Bromite SystemWebView as an user app
+
+You can either modify `framework-res.apk` or create an overlay so that the changes explained earlier (`res/xml/config_webview_packages.xml`) allow installation of the Bromite SystemWebView as a system app or an user app.
 
 # Verifying installation
 
