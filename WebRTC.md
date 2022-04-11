@@ -1,8 +1,10 @@
 ## Privacy-sensitive information
 
-There are 2 private details that will leak in default Chromium:
+There are 2 private details that will leak in default Chromium through webRTC:
 1. your actual IP address even if using a [Proxy](https://github.com/bromite/bromite/wiki/ProxyConfiguration)
 2. your LAN address (in regular tabs or custom intent tabs)
+
+You can verify this using a website like: https://ip8.com/webrtc-test
 
 ## Bromite configuration
 
