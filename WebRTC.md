@@ -1,4 +1,18 @@
-WebRTC in Chromium/Bromite supports the following configuration:
+## Privacy-sensitive information
+
+There are 2 private details that will leak in default Chromium:
+1. your actual IP address even if using a [Proxy](https://github.com/bromite/bromite/wiki/ProxyConfiguration)
+2. your LAN address (in regular tabs or custom intent tabs)
+
+## Bromite configuration
+
+(1) and (2) are mitigated in Bromite by using the `Disable non-proxied UDP` hard-coded configuration.
+(2) could be mitigated by using the `Use the default public interface only` configuration but it would not cover (1).
+
+The desktop version of Chromium has options to control webRTC (and also disable it) however the Android version (which Bromite uses) does not, thus configuration cannot currently be changed by the user.
+
+## Configuration internals
+WebRTC in Chromium/Bromite supports the following internal configuration:
 
 Setting | Effect 
 --- | ---
@@ -8,6 +22,6 @@ Setting | Effect
 
 From https://github.com/aghorler/WebRTC-Leak-Prevent/blob/master/DOCUMENTATION.md
 
-## Bromite configuration
+# History
 
-Bromite uses a hard-coded setting of `Disable non-proxied UDP` for all webRTC traffic (including custom tabs); this unfortunately means that webRTC communication will not work for most users (depends on UDP proxy usage).
+* supported since version 69
