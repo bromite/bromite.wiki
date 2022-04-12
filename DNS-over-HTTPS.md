@@ -34,7 +34,7 @@ https://www.dnsleaktest.com
 
 Some notes about how DNS works internally in Chromium/Bromite.
 
-* Chromium/Bromite will always use the Android system DNS as a fallback and browser starts in such (implicit) configuration state
+* Chromium/Bromite [will always use the Android system DNS as a fallback](https://bugs.chromium.org/p/chromium/issues/detail?id=1315278#c3) and browser starts in such (implicit) configuration state
 * `SystemDnsConfigChangeNotifier::Core` will trigger `OnConfigChanged` when system DNS changes
 * under some circumstances (e.g. `/system/etc/hosts` insufficient file permissions) this trigger never happens, thus `DnsClient::system_config_` will never be set by the `SetSystemConfig` call and in such cases browser will be in an inconsistent state
 * this inconsistent state causes DoH initialisation to not succeed because there is no valid system DNS configuration (see `DnsClient::BuildEffectiveConfig()` which returns early in case there is no `DnsClient::system_config_`)
