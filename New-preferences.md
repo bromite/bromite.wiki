@@ -7,6 +7,8 @@ Some Bromite features are controlled via new preferences, namely:
 * Site settings -> Cookies -> Keep cookies only until you quit your browser
 * Site settings -> Javascript JIT
 * Privacy -> History expiration in days
+* Privacy -> Timezone override
+* Privacy -> User agent customization
 
 These preferences can be accessed from the Privacy or Site settings sections.
 
